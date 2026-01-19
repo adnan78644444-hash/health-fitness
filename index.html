@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Health Journey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 : LOGIN -->
+<div id="loginPage" class="page active">
+  <h2>💪 Fitness Tracker Login</h2>
+  <p>Track your health and stay motivated every day!</p>
+  <input type="text" id="username" placeholder="Enter username">
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="login()">Login</button>
+  <p id="loginError" style="color:red;"></p>
+</div>
+
+<!-- PAGE 2 : DASHBOARD -->
+<div id="dashboardPage" class="page hidden">
+  <h2>Welcome to Dashboard</h2>
+  <p>Your healthy journey starts here!</p>
+  <button onclick="goToJourney()">Start Your Journey</button>
+</div>
+
+<!-- PAGE 3 : JOURNEY -->
+<div id="journeyPage" class="page hidden">
+  <h2>Health Journey</h2>
+
+  <input type="number" id="weight" placeholder="Enter your weight (kg)">
+  <input type="number" id="hours" placeholder="Workout hours per day">
+
+  <button onclick="calculate()">Get Result</button>
+
+  <h3 id="waterResult"></h3>
+  <p id="motivation"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
